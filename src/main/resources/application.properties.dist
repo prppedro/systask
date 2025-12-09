@@ -1,0 +1,6 @@
+spring.application.name=systask
+server.port=8090
+spring.datasource.url=jdbc:postgresql://localhost:5432/systask
+spring.datasource.username=aaaaaaaaaaaaaaaaaaaaaaaaaa
+spring.datasource.password=**************************
+#spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect
